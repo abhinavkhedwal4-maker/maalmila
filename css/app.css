@@ -1,0 +1,633 @@
+/* Sticky Shop Signboard Header */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  background: var(--indigo);
+  color: var(--on-indigo);
+  border-bottom: 3px solid var(--turmeric);
+  padding: var(--space-2) var(--space-4);
+}
+
+.app-topbar {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.signboard-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.brand-mark {
+  display: inline-flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--on-indigo);
+}
+
+.shop-sign-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+  font-weight: 800;
+  color: var(--turmeric);
+  line-height: 1.1;
+}
+
+.brand-sub {
+  font-size: 0.78rem;
+  color: #E8ECFF;
+  line-height: 1.2;
+}
+
+.header-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.app-header .lang-select {
+  min-height: var(--touch-min);
+  background: var(--paper);
+  color: #1B1F3B;
+  font-size: 0.84rem;
+  font-weight: 700;
+  max-width: 152px;
+}
+
+:root[data-theme="dark"] .app-header .lang-select {
+  color: var(--ink);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .app-header .lang-select {
+    color: var(--ink);
+  }
+}
+
+.theme-toggle {
+  min-height: var(--touch-min);
+  padding: 0.35rem 0.7rem;
+  border: 2px solid var(--turmeric);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--turmeric);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.signboard-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--turmeric);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--turmeric);
+}
+
+.lang-picker-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Main Content Area (padded for fixed bottom tab bar + mic dock) */
+.app-main {
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-3) calc(var(--tabbar-h) + var(--mic-dock-h) + 2.5rem);
+}
+
+.app-main > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+body[data-no-mic="true"] .app-main {
+  padding-bottom: calc(var(--tabbar-h) + 2rem);
+}
+
+.page-intro {
+  margin-bottom: var(--space-4);
+}
+
+.page-intro h1 {
+  font-size: clamp(1.35rem, 3vw, 1.9rem);
+}
+
+.page-intro p {
+  margin: 0;
+  color: var(--ink-muted);
+}
+
+/* Bottom Tab Bar (no top tab row on mobile) */
+.bottom-tabbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  height: var(--tabbar-h);
+  background: var(--indigo);
+  border-top: 3px solid var(--turmeric);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  align-items: stretch;
+}
+
+.tab-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  min-height: var(--touch-min);
+  color: #E2E6FF;
+  text-decoration: none;
+  font-size: 0.74rem;
+  font-weight: 700;
+  position: relative;
+  padding: 0.25rem 0.15rem;
+}
+
+.tab-item svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.tab-item.is-active {
+  color: var(--turmeric);
+}
+
+.tab-item.is-active::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  width: 58%;
+  height: 4px;
+  background: var(--turmeric);
+  border-radius: 2px;
+}
+
+/* Fixed Central Mic Dock above Tab Bar */
+.mic-dock-shell {
+  position: fixed;
+  bottom: var(--tabbar-h);
+  left: 0;
+  right: 0;
+  z-index: 85;
+  pointer-events: none;
+  padding: 0 var(--space-3) var(--space-2);
+}
+
+.mic-dock-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.mic-dock-drawer {
+  width: 100%;
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: var(--space-3);
+  pointer-events: auto;
+}
+
+.mic-dock-bar {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  pointer-events: auto;
+}
+
+.mic-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 154px;
+  min-height: 88px;
+  padding: 0.65rem 1.05rem;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 800;
+  background: var(--turmeric);
+  color: var(--on-turmeric);
+  border: 2.5px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: var(--shadow-lg);
+  cursor: pointer;
+}
+
+.mic-btn.is-listening {
+  background: var(--leaf);
+  color: var(--on-leaf);
+}
+
+.soundwave {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 22px;
+}
+
+.soundwave span {
+  display: block;
+  width: 3px;
+  height: 8px;
+  background: currentColor;
+  border-radius: 2px;
+}
+
+.mic-btn.is-listening .soundwave span {
+  animation: wave-bounce 0.75s ease-in-out infinite;
+}
+
+.mic-btn.is-listening .soundwave span:nth-child(2) { animation-delay: 0.1s; }
+.mic-btn.is-listening .soundwave span:nth-child(3) { animation-delay: 0.2s; }
+.mic-btn.is-listening .soundwave span:nth-child(4) { animation-delay: 0.3s; }
+
+@keyframes wave-bounce {
+  0%, 100% { height: 7px; }
+  50% { height: 22px; }
+}
+
+.type-toggle-btn {
+  min-height: var(--touch-min);
+  padding: 0.45rem 0.75rem;
+  background: var(--surface);
+  color: var(--ink);
+  border: var(--border);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  font-weight: 700;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  max-width: 150px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.interim-box, .voice-alert, .clarify-banner, .info-banner {
+  padding: 0.65rem 0.85rem;
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.interim-box { background: var(--sky); }
+.voice-alert { background: var(--kraft); }
+.voice-alert.is-strong { background: var(--chilli-soft); color: var(--chilli); }
+.clarify-banner { background: var(--kraft); }
+.info-banner { background: var(--sky); }
+
+.typed-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.typed-form .typed-input {
+  flex: 1 1 200px;
+}
+
+.example-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+}
+
+.chip-label {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.chip-btn {
+  min-height: var(--touch-min);
+  padding: 0.3rem 0.7rem;
+  font-size: 0.82rem;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--surface-alt);
+  border: var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.sheet-actions, .head-actions, .inline-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.field-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+}
+
+.warn-list {
+  margin: 0 0 0.75rem;
+  padding-left: 1.2rem;
+}
+
+.bill-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.85rem;
+}
+
+.bill-totals {
+  margin-top: 0.85rem;
+  text-align: right;
+  font-size: 1rem;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.bill-totals .grand-total {
+  font-size: 1.45rem;
+  font-weight: 800;
+  margin-top: 0.25rem;
+}
+
+.claim-preview {
+  white-space: pre-wrap;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  background: var(--surface-alt);
+  color: var(--ink);
+  padding: 0.75rem;
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  margin: 0.5rem 0;
+}
+
+.compact-list {
+  margin: 0 0 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.section-block {
+  margin-top: 1.25rem;
+}
+
+.section-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.muted {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+/* ===================================================
+   PAGE METAPHORS (Ledger, Challan, Thermal, Parchi)
+   =================================================== */
+
+/* 1. Order Page = Khata Ledger with red margin + ruled horizontal lines */
+body[data-page="order"] .list-card,
+body[data-page="order"] .confirm-sheet {
+  position: relative;
+  padding-left: 2.35rem;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(27, 31, 59, 0.1) 31px,
+    rgba(27, 31, 59, 0.1) 32px
+  );
+}
+
+body[data-page="order"] .list-card::before,
+body[data-page="order"] .confirm-sheet::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 1.65rem;
+  width: 2px;
+  background: var(--chilli);
+}
+
+/* 2. Delivery Page = Challan Slip with perforated top + rotated rubber stamp */
+body[data-page="delivery"] .reconcile-card {
+  position: relative;
+  border-top: 4px dashed var(--border-color);
+  padding-top: 1.25rem;
+}
+
+body[data-page="delivery"] .reconcile-card .status-chip {
+  transform: rotate(-4deg);
+  border-width: 2.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* 3. Bol-Bill = Narrow Thermal Receipt with zigzag bottom edge & sticky total bar */
+body[data-page="bill"] .bol-bill-card {
+  max-width: 560px;
+  margin: 0 auto 1.25rem;
+  position: relative;
+  border-bottom: none;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  padding-bottom: 1.5rem;
+}
+
+body[data-page="bill"] .bol-bill-card::after {
+  content: '';
+  position: absolute;
+  left: -2px;
+  right: -2px;
+  bottom: -12px;
+  height: 12px;
+  background:
+    linear-gradient(135deg, var(--surface) 50%, transparent 50%) -8px 0 / 16px 12px repeat-x,
+    linear-gradient(225deg, var(--surface) 50%, transparent 50%) -8px 0 / 16px 12px repeat-x;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.receipt-lines {
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.receipt-line {
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.8rem;
+  background: var(--paper);
+}
+
+.receipt-line.is-ok {
+  background: var(--leaf-soft);
+}
+
+.receipt-line.is-flagged {
+  background: var(--chilli-soft);
+}
+
+.receipt-line-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.receipt-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.line-index {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.8rem;
+  background: var(--indigo);
+  color: var(--on-indigo);
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+}
+
+.receipt-amount {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.receipt-line-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.receipt-line-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.sticky-total-bar {
+  position: sticky;
+  bottom: calc(var(--tabbar-h) + var(--mic-dock-h) + 0.35rem);
+  z-index: 40;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 0.75rem 0.9rem;
+  margin-top: 0.75rem;
+  background: var(--indigo);
+  color: var(--on-indigo);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+}
+
+.sticky-total-amount {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--turmeric);
+}
+
+/* 4. Claims Page = Parchi slip with tally mark decoration + status stamp */
+body[data-page="claims"] .claim-card {
+  position: relative;
+  background: var(--paper);
+  border-style: dashed;
+}
+
+body[data-page="claims"] .claim-card::before {
+  content: '||||  ||||';
+  position: absolute;
+  top: 0.6rem;
+  right: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  opacity: 0.55;
+  letter-spacing: 0.1em;
+}
+
+.list-card.is-voided {
+  opacity: 0.65;
+  background: var(--surface-alt);
+}
+
+.lang-check-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.lc-result {
+  background: var(--surface-alt);
+  border: var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.8rem;
+  margin-top: 0.65rem;
+}
+
+.native-sample {
+  font-size: 1.05rem;
+}
+
+@media (min-width: 768px) {
+  .lang-check-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

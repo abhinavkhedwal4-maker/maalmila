@@ -1,0 +1,11 @@
+{
+  "codes": ["kg", "g", "l", "ml", "pcs", "dozen", "packet", "box", "bag"],
+  "base": {
+    "kg": { "to": "g", "factor": 1000 },
+    "g": { "to": "g", "factor": 1 },
+    "l": { "to": "ml", "factor": 1000 },
+    "ml": { "to": "ml", "factor": 1 },
+    "dozen": { "to": "pcs", "factor": 12 },
+    "pcs": { "to": "pcs", "factor": 1 }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "lang": "te",
+  "locale": "te-IN",
+  "numbers": {
+    "sunna": 0, "సున్నా": 0,
+    "okati": 1, "oka": 1, "ఒకటి": 1, "ఒక": 1,
+    "rendu": 2, "రెండు": 2,
+    "moodu": 3, "mudu": 3, "మూడు": 3,
+    "naalugu": 4, "nalugu": 4, "నాలుగు": 4,
+    "aidu": 5, "ayidu": 5, "ఐదు": 5, "అయిదు": 5,
+    "aaru": 6, "ఆరు": 6,
+    "edu": 7, "yedu": 7, "ఏడు": 7,
+    "enimidi": 8, "ఎనిమిది": 8,
+    "tommidi": 9, "తొమ్మిది": 9,
+    "padi": 10, "పది": 10,
+    "padakondu": 11, "పదకొండు": 11,
+    "pannendu": 12, "పన్నెండు": 12,
+    "padamoodu": 13, "పదమూడు": 13,
+    "padanaalugu": 14, "పద్నాలుగు": 14,
+    "padihenu": 15, "పదిహేను": 15,
+    "padahaaru": 16, "పదహారు": 16,
+    "padihedu": 17, "పదిహేడు": 17,
+    "paddenimidi": 18, "పద్దెనిమిది": 18,
+    "pandommidi": 19, "పందొమ్మిది": 19,
+    "iravai": 20, "ఇరవై": 20,
+    "muppai": 30, "ముప్పై": 30,
+    "nalabhai": 40, "నలభై": 40,
+    "yaabhai": 50, "యాభై": 50,
+    "aravai": 60, "అరవై": 60,
+    "debbai": 70, "డెబ్బై": 70,
+    "enabhai": 80, "ఎనభై": 80,
+    "tombhai": 90, "తొంభై": 90
+  },
+  "multipliers": {
+    "vanda": 100, "nooru": 100, "వంద": 100, "నూరు": 100,
+    "veyyi": 1000, "vela": 1000, "వెయ్యి": 1000, "వేల": 1000,
+    "laksha": 100000, "లక్ష": 100000
+  },
+  "fractions": {
+    "ara": 0.5, "అర": 0.5,
+    "paavu": 0.25, "పావు": 0.25,
+    "muppaavu": 0.75, "ముప్పావు": 0.75,
+    "okatinara": 1.5, "ఒకటిన్నర": 1.5,
+    "rendunnara": 2.5, "రెండున్నర": 2.5
+  },
+  "units": {
+    "kilo": "kg", "కిలో": "kg", "కేజీ": "kg",
+    "gram": "g", "గ్రాము": "g", "గ్రామ్": "g",
+    "liter": "l", "litre": "l", "లీటర్": "l",
+    "ml": "ml", "ఎంఎల్": "ml",
+    "piece": "pcs", "పీస్": "pcs",
+    "dozen": "dozen", "డజను": "dozen", "డజన్": "dozen",
+    "packet": "packet", "ప్యాకెట్": "packet",
+    "box": "box", "డబ్బా": "box", "బాక్స్": "box",
+    "bag": "bag", "బస్తా": "bag", "basta": "bag", "సంచి": "bag"
+  },
+  "currency": ["rupayalu", "roopayalu", "రూపాయలు", "రూపాయి"],
+  "per": ["prati", "ప్రతి"],
+  "stop": ["mariyu", "మరియు", "ki", "కి", "lo", "లో", "nunchi", "నుంచి"],
+  "verbs": {
+    "sold": ["ammanu", "అమ్మాను", "ichanu", "ఇచ్చాను"],
+    "order": ["ivvandi", "ఇవ్వండి", "pampandi", "పంపండి", "kaavali", "కావాలి"],
+    "received": ["vachindi", "వచ్చింది", "vachayi", "వచ్చాయి"],
+    "damaged": ["paadayindi", "పాడైంది", "pagilindi", "పగిలింది", "kharab", "ఖరాబ్"],
+    "missing": ["takkuva", "తక్కువ", "ledu", "లేదు"],
+    "ok": ["sare", "సరే", "anni", "అన్నీ", "poora", "పూర్తి"],
+    "yes": ["avunu", "అవును", "sare", "సరే"],
+    "no": ["kaadu", "కాదు", "vaddu", "వద్దు"],
+    "undo": ["teeyandi", "తీయండి", "venakki", "వెనక్కి"]
+  },
+  "verify": ["okatinara", "rendunnara", "muppaavu", "paddenimidi", "vachayi"],
+  "collisions": ["aaru"]
+}

@@ -1,0 +1,57 @@
+[
+  { "cat": "hinglish", "lang": "hi", "text": "2 kilo chawal aur 1 litre doodh", "expect": { "lines": [{ "itemId": "rice", "qty": 2, "unit": "kg" }, { "itemId": "milk", "qty": 1, "unit": "l" }], "warnings": [] } },
+  { "cat": "hinglish", "lang": "hi", "text": "paanch packet maggi aur teen sabun", "expect": { "lines": [{ "itemId": "noodles", "qty": 5, "unit": "packet" }, { "itemId": "soap", "qty": 3, "unit": null }], "warnings": [] } },
+  { "cat": "hinglish", "lang": "hi", "text": "do packet namak aur ek bottle sauce", "expect": { "lines": [{ "itemId": "salt", "qty": 2, "unit": "packet" }, { "itemId": "ketchup", "qty": 1, "unit": "pcs" }], "warnings": [] } },
+  { "cat": "hinglish", "lang": "hi", "text": "teen kilo atta aur do kilo besan", "expect": { "lines": [{ "itemId": "atta", "qty": 3, "unit": "kg" }, { "itemId": "besan", "qty": 2, "unit": "kg" }], "warnings": [] } },
+  { "cat": "hinglish", "lang": "hi", "text": "ek kilo sarso tel aur aadha kilo ghee", "expect": { "lines": [{ "itemId": "mustard_oil", "qty": 1, "unit": "kg" }, { "itemId": "ghee", "qty": 0.5, "unit": "kg" }], "warnings": [] } },
+  { "cat": "hinglish", "lang": "hi", "text": "das rupaye wale char biscuit", "expect": { "lines": [{ "itemId": "biscuits", "qty": 4, "unit": null }], "warnings": [] } },
+
+  { "cat": "english", "lang": "en", "text": "three kg sugar and two kg onions", "expect": { "lines": [{ "itemId": "sugar", "qty": 3, "unit": "kg" }, { "itemId": "onion", "qty": 2, "unit": "kg" }], "warnings": [] } },
+  { "cat": "english", "lang": "en", "text": "one kg paneer and 500 g curd", "expect": { "lines": [{ "itemId": "paneer", "qty": 1, "unit": "kg" }, { "itemId": "curd", "qty": 500, "unit": "g" }], "warnings": [] } },
+  { "cat": "english", "lang": "en", "text": "two packets butter rs 112", "expect": { "lines": [{ "itemId": "butter", "qty": 2, "unit": "packet", "lineTotalPaise": 11200 }], "warnings": [] } },
+  { "cat": "english", "lang": "en", "text": "four bottles shampoo and two toothpaste", "expect": { "lines": [{ "itemId": "shampoo", "qty": 4, "unit": "pcs" }, { "itemId": "toothpaste", "qty": 2, "unit": null }], "warnings": [] } },
+  { "cat": "english", "lang": "en", "text": "five kg potatoes 160 rupees", "expect": { "lines": [{ "itemId": "potato", "qty": 5, "unit": "kg", "lineTotalPaise": 16000 }], "warnings": [] } },
+
+  { "cat": "mixed_scripts", "lang": "hi", "text": "२ kilo पनीर aur 500 gram चीनी", "expect": { "lines": [{ "itemId": "paneer", "qty": 2, "unit": "kg" }, { "itemId": "sugar", "qty": 500, "unit": "g" }], "warnings": [] } },
+  { "cat": "mixed_scripts", "lang": "hi", "text": "दो packet मैगी और 1 litre दूध", "expect": { "lines": [{ "itemId": "noodles", "qty": 2, "unit": "packet" }, { "itemId": "milk", "qty": 1, "unit": "l" }], "warnings": [] } },
+  { "cat": "mixed_scripts", "lang": "hi", "text": "३ किलो आलू ५० रुपये", "expect": { "lines": [{ "itemId": "potato", "qty": 3, "unit": "kg", "lineTotalPaise": 5000 }], "warnings": [] } },
+  { "cat": "mixed_scripts", "lang": "hi", "text": "1 kilo मक्खन aur एक dozen अंडे", "expect": { "lines": [{ "itemId": "butter", "qty": 1, "unit": "kg" }, { "itemId": "eggs", "qty": 1, "unit": "dozen" }], "warnings": [] } },
+
+  { "cat": "repeated_items", "lang": "hi", "text": "8k paneer do kilo paneer", "expect": { "lines": [{ "itemId": "paneer", "qty": 8, "unit": null }, { "itemId": "paneer", "qty": 2, "unit": "kg" }], "warnings": ["AMBIGUOUS_K"] } },
+  { "cat": "repeated_items", "lang": "hi", "text": "1 kilo chawal aur 2 kilo basmati chawal", "expect": { "lines": [{ "itemId": "rice", "qty": 1, "unit": "kg" }, { "itemId": "rice", "qty": 2, "unit": "kg" }], "warnings": [] } },
+  { "cat": "repeated_items", "lang": "hi", "text": "2 packet biscuit aur 5 packet parle g", "expect": { "lines": [{ "itemId": "biscuits", "qty": 2, "unit": "packet" }, { "itemId": "biscuits", "qty": 5, "unit": "packet" }], "warnings": [] } },
+  { "cat": "repeated_items", "lang": "hi", "text": "1 kilo pyaaz aur aadha kilo pyaaz", "expect": { "lines": [{ "itemId": "onion", "qty": 1, "unit": "kg" }, { "itemId": "onion", "qty": 0.5, "unit": "kg" }], "warnings": [] } },
+
+  { "cat": "per_kilo_vs_total", "lang": "hi", "text": "paneer 2 kilo 400 rupaye kilo", "expect": { "lines": [{ "itemId": "paneer", "qty": 2, "unit": "kg", "unitPricePaise": 40000 }], "warnings": [] } },
+  { "cat": "per_kilo_vs_total", "lang": "hi", "text": "paneer 2 kilo 560 rupaye", "expect": { "lines": [{ "itemId": "paneer", "qty": 2, "unit": "kg", "lineTotalPaise": 56000 }], "warnings": [] } },
+  { "cat": "per_kilo_vs_total", "lang": "hi", "text": "500 gram kaju 450 rupaye", "expect": { "lines": [{ "itemId": "cashew", "qty": 500, "unit": "g", "lineTotalPaise": 45000 }], "warnings": [] } },
+  { "cat": "per_kilo_vs_total", "lang": "en", "text": "rice 5 kg 75 rs per kg", "expect": { "lines": [{ "itemId": "rice", "qty": 5, "unit": "kg", "unitPricePaise": 7500 }], "warnings": [] } },
+  { "cat": "per_kilo_vs_total", "lang": "hi", "text": "ghee 1 litre 620 rupaye litre", "expect": { "lines": [{ "itemId": "ghee", "qty": 1, "unit": "l", "unitPricePaise": 62000 }], "warnings": [] } },
+
+  { "cat": "ambiguous_k", "lang": "hi", "text": "8k paneer", "expect": { "lines": [{ "itemId": "paneer", "qty": 8, "unit": null }], "warnings": ["AMBIGUOUS_K"] } },
+  { "cat": "ambiguous_k", "lang": "hi", "text": "2k cheeni", "expect": { "lines": [{ "itemId": "sugar", "qty": 2, "unit": null }], "warnings": ["AMBIGUOUS_K"] } },
+  { "cat": "ambiguous_k", "lang": "hi", "text": "8k tel aur 1 kilo dahi", "expect": { "lines": [{ "itemId": "cooking_oil", "qty": 8, "unit": null }, { "itemId": "curd", "qty": 1, "unit": "kg" }], "warnings": ["AMBIGUOUS_K"] } },
+  { "cat": "ambiguous_k", "lang": "en", "text": "5k wheat flour", "expect": { "lines": [{ "itemId": "atta", "qty": 5, "unit": null }], "warnings": ["AMBIGUOUS_K"] } },
+
+  { "cat": "decimals_fractions", "lang": "hi", "text": "2.5 kilo aalu", "expect": { "lines": [{ "itemId": "potato", "qty": 2.5, "unit": "kg" }], "warnings": [] } },
+  { "cat": "decimals_fractions", "lang": "hi", "text": "dedh kilo pyaaz", "expect": { "lines": [{ "itemId": "onion", "qty": 1.5, "unit": "kg" }], "warnings": [] } },
+  { "cat": "decimals_fractions", "lang": "hi", "text": "aadha kilo dahi", "expect": { "lines": [{ "itemId": "curd", "qty": 0.5, "unit": "kg" }], "warnings": [] } },
+  { "cat": "decimals_fractions", "lang": "hi", "text": "dhai litre doodh", "expect": { "lines": [{ "itemId": "milk", "qty": 2.5, "unit": "l" }], "warnings": [] } },
+  { "cat": "decimals_fractions", "lang": "hi", "text": "saadhe teen kilo chawal", "expect": { "lines": [{ "itemId": "rice", "qty": 3.5, "unit": "kg" }], "warnings": [] } },
+
+  { "cat": "units", "lang": "hi", "text": "2 packet paneer", "expect": { "lines": [{ "itemId": "paneer", "qty": 2, "unit": "packet" }], "warnings": [] } },
+  { "cat": "units", "lang": "hi", "text": "3 dozen anda", "expect": { "lines": [{ "itemId": "eggs", "qty": 3, "unit": "dozen" }], "warnings": [] } },
+  { "cat": "units", "lang": "hi", "text": "500 gram haldi", "expect": { "lines": [{ "itemId": "turmeric", "qty": 500, "unit": "g" }], "warnings": [] } },
+  { "cat": "units", "lang": "hi", "text": "1 bori atta", "expect": { "lines": [{ "itemId": "atta", "qty": 1, "unit": "bag" }], "warnings": [] } },
+
+  { "cat": "fuzzy_collisions", "lang": "hi", "text": "2 kilo panner", "expect": { "lines": [{ "itemId": "paneer", "qty": 2, "unit": "kg" }], "warnings": ["FUZZY_ITEM"] } },
+  { "cat": "fuzzy_collisions", "lang": "hi", "text": "1 kilo chawel", "expect": { "lines": [{ "itemId": "rice", "qty": 1, "unit": "kg" }], "warnings": ["FUZZY_ITEM"] } },
+  { "cat": "fuzzy_collisions", "lang": "hi", "text": "3 packet biscut", "expect": { "lines": [{ "itemId": "biscuits", "qty": 3, "unit": "packet" }], "warnings": ["FUZZY_ITEM"] } },
+  { "cat": "fuzzy_collisions", "lang": "hi", "text": "2 kilo sakhr", "expect": { "lines": [{ "itemId": "sugar", "qty": 2, "unit": "kg" }], "warnings": ["FUZZY_ITEM"] } },
+
+  { "cat": "do_ambiguity", "lang": "hi", "text": "2 kilo paneer do", "expect": { "lines": [{ "itemId": "paneer", "qty": 2, "unit": "kg" }], "warnings": [] } },
+  { "cat": "do_ambiguity", "lang": "hi", "text": "2 kilo paneer do aur 1 kilo dahi do", "expect": { "lines": [{ "itemId": "paneer", "qty": 2, "unit": "kg" }, { "itemId": "curd", "qty": 1, "unit": "kg" }], "warnings": [] } },
+  { "cat": "do_ambiguity", "lang": "hi", "text": "paneer do", "expect": { "lines": [{ "itemId": "paneer", "qty": 1, "unit": null }], "warnings": ["NO_QTY"] } },
+  { "cat": "do_ambiguity", "lang": "hi", "text": "paneer do kilo", "expect": { "lines": [{ "itemId": "paneer", "qty": 2, "unit": "kg" }], "warnings": [] } },
+  { "cat": "do_ambiguity", "lang": "hi", "text": "ek sau do gram jeera", "expect": { "lines": [{ "itemId": "cumin", "qty": 102, "unit": "g" }], "warnings": [] } }
+]

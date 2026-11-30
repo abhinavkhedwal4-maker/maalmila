@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" fill="none" role="img" aria-label="Kirana shopkeeper and wholesaler characters">
+  <!-- Shopkeeper -->
+  <circle cx="95" cy="54" r="22" fill="#FFF3D6" stroke="#141413" stroke-width="2"/>
+  <path d="M87 52 H91 M99 52 H103 M88 62 Q95 68 102 62" stroke="#141413" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M62 140 C62 102, 128 102, 128 140 Z" fill="#2346D6" stroke="#141413" stroke-width="2"/>
+  <rect x="134" y="42" width="66" height="30" rx="8" fill="#FFB547" stroke="#141413" stroke-width="1.5"/>
+  <text x="167" y="61" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#141413">18 aaye!</text>
+
+  <!-- Supplier -->
+  <circle cx="265" cy="54" r="22" fill="#E5FAEE" stroke="#141413" stroke-width="2"/>
+  <path d="M257 52 H261 M269 52 H273 M258 62 Q265 67 272 62" stroke="#141413" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M232 140 C232 102, 298 102, 298 140 Z" fill="#8FE3B4" stroke="#141413" stroke-width="2"/>
+  <rect x="168" y="96" width="68" height="30" rx="8" fill="#C7B9FF" stroke="#141413" stroke-width="1.5"/>
+  <text x="202" y="115" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#141413">Accepted</text>
+</svg>

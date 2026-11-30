@@ -1,0 +1,6 @@
+services:
+  maalmila:
+    build: .
+    ports:
+      - "3000:80"
+    restart: unless-stopped

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MaalMila — Order, Receive, Bill, All by Voice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=JetBrains+Mono:wght@400;700&family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css?v=2" />
+  <link rel="stylesheet" href="/css/base.css?v=2" />
+  <link rel="stylesheet" href="/css/components.css?v=2" />
+  <link rel="stylesheet" href="/css/landing.css?v=2" />
+</head>
+<body>
+  <header class="landing-header">
+    <div class="landing-nav-wrap">
+      <div class="landing-wordmark">
+        <span class="landing-wordmark-title">MaalMila</span>
+        <span class="landing-wordmark-sub">order, receive, bill, all by voice</span>
+      </div>
+      <div class="landing-header-actions">
+        <button type="button" id="landing-theme-toggle" class="landing-theme-toggle" aria-label="Toggle Day or Night mode">☾ Night</button>
+        <button type="button" id="landing-nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="landing-nav-menu">Menu</button>
+      </div>
+      <nav id="landing-nav-menu" class="landing-nav-menu" aria-label="Landing navigation">
+        <div class="landing-nav-links">
+          <a href="#strip">5 Flows</a>
+          <a href="#timeline">How It Works</a>
+          <a href="#languages">Languages</a>
+          <a href="#claim-demo">Claim Tool</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <a class="btn btn-primary" href="/pages/order.html">Open App / ऐप खोलें →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="landing-container hero-grid">
+        <div>
+          <span class="hero-eyebrow">KIRANA LEDGER · ZERO KEYS · INTEGER PAISE</span>
+          <h1 class="hero-title">
+            MaalMila: order, receive, <em>bill</em>, all by voice.
+          </h1>
+          <p class="hero-copy">
+            Speak naturally in Hindi, Hinglish, or English to place supplier orders, check arriving stock for shortages and damage, send WhatsApp claims, and print exact customer bills in <strong>Bol-Bill</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/pages/order.html">Start Speaking / ऑर्डर शुरू करें →</a>
+            <a class="btn btn-secondary" href="/pages/bill.html">Try Bol-Bill</a>
+            <a class="btn btn-secondary" href="/pages/settings.html">Demo Shop Setup</a>
+          </div>
+          <p class="hero-trust">
+            100% browser localStorage · Integer paise math · Nothing saved without confirm · Typed fallback always ready
+          </p>
+        </div>
+
+        <div class="hero-receipt-wrap" aria-label="Sample Bol-Bill live receipt">
+          <article class="hero-receipt">
+            <div class="hr-head">
+              <span class="hr-shop">My Kirana Store · Bol-Bill</span>
+              <span class="badge badge-ok">✓ LIVE RECEIPT</span>
+            </div>
+            <div class="hr-uttered">🎙 "8K paneer do kilo paneer"</div>
+            <div class="hr-line">
+              <div class="hr-item">#1 पनीर (paneer)</div>
+              <div class="hr-amt">₹3,200.00</div>
+              <div class="hr-meta">
+                <span>8 kg × ₹400/kg</span>
+                <span class="badge badge-warn">⚠ ambiguous → 8 kilo</span>
+                <span class="badge badge-demo">★ demo price</span>
+              </div>
+            </div>
+            <div class="hr-line">
+              <div class="hr-item">#2 पनीर (paneer)</div>
+              <div class="hr-amt">₹800.00</div>
+              <div class="hr-meta">
+                <span>2 kg × ₹400/kg</span>
+                <span class="badge badge-ok">✓ confirmed</span>
+              </div>
+            </div>
+            <div class="hr-guard">
+              Guard: "8k" asked "8 kilo ya ₹8,000?" before pricing.
+            </div>
+            <div class="hr-total">
+              <span>TOTAL</span>
+              <span>₹4,000.00</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="strip" class="landing-section">
+      <div class="landing-container">
+        <h2 class="section-heading">Five tools in one <em>bolchal</em> flow</h2>
+        <p class="section-sub">Click or tab across each stage — no complex menus, no Excel sheets, no floating-point rounding bugs.</p>
+        <div class="cards-strip">
+          <article class="strip-card is-active" data-tone="amber" tabindex="0" aria-expanded="true">
+            <span class="strip-tag">01 · Order</span>
+            <h3>Khata Ledger PO</h3>
+            <p class="strip-detail">"Sharma Traders 20 tel packet 10 chawal bori" — extracts supplier, items, units, and asks if anything is missing.</p>
+          </article>
+          <article class="strip-card" data-tone="lavender" tabindex="0" aria-expanded="false">
+            <span class="strip-tag">02 · Delivery</span>
+            <h3>Challan Stock Check</h3>
+            <p class="strip-detail">"tel 18 aaye ek packet damaged baaki sab theek" — computes Order, Aaya, Kam, and Kharab, and adds usable qty to stock.</p>
+          </article>
+          <article class="strip-card" data-tone="cobalt" tabindex="0" aria-expanded="false">
+            <span class="strip-tag">03 · Claim</span>
+            <h3>Parchi Claim Note</h3>
+            <p class="strip-detail">Turns partial deliveries into a shareable WhatsApp claim note and printable slip the supplier can Accept or Dispute.</p>
+          </article>
+          <article class="strip-card" data-tone="mint" tabindex="0" aria-expanded="false">
+            <span class="strip-tag">04 · Bol-Bill</span>
+            <h3>Bol-Bill Thermal</h3>
+            <p class="strip-detail">Live receipt builder with guards for "8K paneer do kilo paneer", voice corrections, stock checks, GST, and WhatsApp bills.</p>
+          </article>
+          <article class="strip-card" data-tone="cream" tabindex="0" aria-expanded="false">
+            <span class="strip-tag">05 · Languages</span>
+            <h3>8 Indian Scripts</h3>
+            <p class="strip-detail">Hindi and English tested; Kannada, Telugu, Tamil, Marathi, Bengali and Gujarati in beta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="landing-section">
+      <div class="landing-container">
+        <h2 class="section-heading">How it works — nothing saves without <em>confirm</em></h2>
+        <p class="section-sub">Accuracy comes before speed. Every spoken number, unit, and rupee total is read back to you first.</p>
+        <div class="timeline-grid">
+          <div class="timeline-step is-active">
+            <div class="step-num">1</div>
+            <h3>Speak or Type</h3>
+            <p>Tap the large mic dock in Chrome or open the collapsed "Type instead / टाइप करें" drawer if the shop is noisy or offline.</p>
+          </div>
+          <div class="timeline-step">
+            <div class="step-num">2</div>
+            <h3>Clarify &amp; Read-Back</h3>
+            <p>Ambiguous phrases like "8k" trigger an instant choice ("8 kilo ya ₹8,000?") and TTS reads every line aloud.</p>
+          </div>
+          <div class="timeline-step">
+            <div class="step-num">3</div>
+            <h3>Confirm &amp; Print</h3>
+            <p>Say "Haan" or tap Confirm ("SAHI HAI ✓") to save into localStorage, share a WhatsApp claim, or print the GST bill.</p>
+          </div>
+        </div>
+        <div class="art-duo">
+          <div class="art-frame">
+            <img src="/assets/img/characters.svg" alt="Shopkeeper and wholesaler confirming delivery claim" />
+          </div>
+          <div class="art-frame">
+            <img src="/assets/img/store-line-art.svg" alt="Kirana store shelves, grain sacks, and counter line art" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="languages" class="landing-section">
+      <div class="landing-container">
+        <h2 class="section-heading">Built for <em>apni bhasha</em> — honestly labeled</h2>
+        <p class="section-sub">Hindi and English tested; Kannada, Telugu, Tamil, Marathi, Bengali and Gujarati in beta.</p>
+        <div class="marquee-box" aria-label="Supported languages marquee">
+          <div class="marquee-track">
+            <span class="marquee-pill is-verified">हिन्दी / Hinglish <small>✓ verified</small></span>
+            <span class="marquee-pill is-verified">English (India) <small>✓ verified</small></span>
+            <span class="marquee-pill">ಕನ್ನಡ <small>⚠ beta</small></span>
+            <span class="marquee-pill">తెలుగు <small>⚠ beta</small></span>
+            <span class="marquee-pill">தமிழ் <small>⚠ beta</small></span>
+            <span class="marquee-pill">मराठी <small>⚠ beta</small></span>
+            <span class="marquee-pill">বাংলা <small>⚠ beta</small></span>
+            <span class="marquee-pill">ગુજરાતી <small>⚠ beta</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="claim-demo" class="landing-section">
+      <div class="landing-container">
+        <h2 class="section-heading">Try the live <em>claim-note</em> parser</h2>
+        <p class="section-sub">Assumes PO-1 from Sharma Traders (20 tel packet, 10 chawal bori, 15 sabun box). Edit the delivery update below:</p>
+        <div class="claim-gen-box">
+          <form id="landing-claim-form" class="typed-form">
+            <label class="sr-only" for="landing-claim-input">Delivery report</label>
+            <input id="landing-claim-input" class="typed-input" type="text" value="tel 18 aaye ek packet damaged baaki sab theek" />
+            <button type="submit" class="btn btn-primary">Generate Claim</button>
+          </form>
+          <div class="example-chips">
+            <span class="chip-label">Samples:</span>
+            <button type="button" class="chip-btn landing-claim-sample" data-sample="tel 18 aaye ek packet damaged baaki sab theek">tel 18 aaye ek packet damaged baaki sab theek</button>
+            <button type="button" class="chip-btn landing-claim-sample" data-sample="18 tel aaye 10 chawal aaye 14 sabun aaye ek kharab">18 tel aaye 10 chawal aaye 14 sabun aaye ek kharab</button>
+          </div>
+          <pre id="landing-claim-output" class="claim-gen-output">MaalMila Claim CL-DEMO (PO-1) — Sharma Traders
+• tel: 2 kam (missing), 1 kharab (damaged)
+Kripya credit note / replacement confirm karein. — MaalMila</pre>
+          <a id="landing-claim-wa" class="btn btn-confirm" href="https://wa.me/?text=MaalMila%20Claim%20CL-DEMO" target="_blank" rel="noopener noreferrer">Preview WhatsApp Share →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="landing-section">
+      <div class="landing-container">
+        <h2 class="section-heading">Honest answers, <em>competitors &amp; limits</em></h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How does MaalMila compare to Khatabook, Vyapar, Dukaan AI, DesiQR, or BillZap?</summary>
+            <p>Khatabook focuses on digital credit ledgers (<em>udhar</em>) and reminders; Vyapar provides SME GST accounting and invoicing; Dukaan / Dukaan AI builds online storefronts; DesiQR and BillZap offer quick digital billing. MaalMila links <strong>inbound supplier delivery checks and shortage/damage WhatsApp claims</strong> directly to <strong>Bol-Bill</strong> checkout using a confirm-before-save trust loop.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does voice recognition work completely offline?</summary>
+            <p>Our number, unit, item, and bill parser runs 100% locally in your browser with zero backend. Chrome's Web Speech API requires internet; when offline or noisy, the "Type instead / टाइप करें" box works identically.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is the Supplier Acknowledgement tab connected to a real backend?</summary>
+            <p>In this prototype, the Supplier tab is simulated inside the same browser using localStorage so you can test the full claim-to-acknowledgement loop end to end. Real WhatsApp sharing is supported via pre-filled <code>wa.me</code> links.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why are 6 regional languages marked "beta"?</summary>
+            <p>Hindi and English tested; Kannada, Telugu, Tamil, Marathi, Bengali and Gujarati in beta. All 6 regional languages pass our lexicon schema and internal fixtures, and can be tested live via <a href="/pages/language-check.html">Language Check</a> before human review promotes them to verified.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <div class="landing-container">
+      <div class="waveform-strip" aria-hidden="true">
+        <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+        <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+        <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+        <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+      </div>
+      <div class="footer-grid">
+        <div><strong>MaalMila</strong> — Vanilla JS ES Modules · Integer Paise Ledger · Built for Build for Bharat · MIT License</div>
+        <div><a href="/pages/order.html">Launch App</a> · <a href="/pages/language-check.html">Language Check</a> · <a href="/pages/settings.html">Settings</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/landing/nav.js"></script>
+  <script type="module" src="/js/landing/cards-strip.js"></script>
+  <script type="module" src="/js/landing/timeline.js"></script>
+  <script type="module" src="/js/landing/marquee.js"></script>
+  <script type="module" src="/js/landing/faq.js"></script>
+  <script type="module" src="/js/landing/claim-generator.js"></script>
+  <script type="module" src="/js/landing/waveform.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+.git
+.github
+tests
+docs
+node_modules
+.env
+.env.*
+Dockerfile
+docker-compose.yml
+.dockerignore
+.gitignore
+.editorconfig
+README.md
+package.json
+package-lock.json
+LICENSE

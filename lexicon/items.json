@@ -1,0 +1,962 @@
+[
+  {
+    "id": "rice",
+    "names": {
+      "hi": ["chawal", "basmati", "basmati chawal", "चावल", "बासमती", "बासमती चावल"],
+      "en": ["rice", "basmati rice"],
+      "kn": ["akki", "ಅಕ್ಕಿ"],
+      "te": ["biyyam", "బియ్యం"],
+      "ta": ["arisi", "அரிசி"],
+      "mr": ["tandul", "taandul", "तांदूळ"],
+      "bn": ["chal", "chaal", "চাল"],
+      "gu": ["chokha", "ચોખા"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 7500,
+    "demoPrice": true
+  },
+  {
+    "id": "sona_masoori_rice",
+    "names": {
+      "hi": ["sona masoori", "sona masuri", "सोना मसूरी"],
+      "en": ["sona masoori rice", "sona masoori"],
+      "kn": ["sona masoori", "ಸೋನಾ ಮಸೂರಿ"],
+      "te": ["sona masoori", "సోనా మసూరి"],
+      "ta": ["sona masoori", "சோனா மசூரி"],
+      "mr": ["sona masoori", "सोना मसूरी"],
+      "bn": ["sona masoori", "সোনা মসুরি"],
+      "gu": ["sona masoori", "સોના મસૂરી"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 5800,
+    "demoPrice": true
+  },
+  {
+    "id": "atta",
+    "names": {
+      "hi": ["atta", "aata", "gehu ka atta", "आटा", "गेहूं का आटा"],
+      "en": ["wheat flour", "flour", "atta"],
+      "kn": ["godhi hittu", "ಗೋಧಿ ಹಿಟ್ಟು"],
+      "te": ["godhuma pindi", "గోధుమ పిండి"],
+      "ta": ["godhumai maavu", "கோதுமை மாவு"],
+      "mr": ["gahu peeth", "kanik", "गहू पीठ", "कणिक"],
+      "bn": ["ata", "আটা"],
+      "gu": ["ghauno lot", "ઘઉંનો લોટ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 4200,
+    "demoPrice": true
+  },
+  {
+    "id": "maida",
+    "names": {
+      "hi": ["maida", "मैदा"],
+      "en": ["refined flour", "maida"],
+      "kn": ["maida", "ಮೈದಾ"],
+      "te": ["maida", "మైదా"],
+      "ta": ["maida", "மைதா"],
+      "mr": ["maida", "मैदा"],
+      "bn": ["moyda", "ময়দা"],
+      "gu": ["maida", "મેંદો"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 4600,
+    "demoPrice": true
+  },
+  {
+    "id": "besan",
+    "names": {
+      "hi": ["besan", "बेसन"],
+      "en": ["gram flour", "besan"],
+      "kn": ["kadale hittu", "ಕಡಲೆ ಹಿಟ್ಟು"],
+      "te": ["senaga pindi", "శనగ పిండి"],
+      "ta": ["kadalai maavu", "கடலை மாவு"],
+      "mr": ["besan", "बेसन"],
+      "bn": ["beshon", "বেসন"],
+      "gu": ["besan", "ચણાનો લોટ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 9500,
+    "demoPrice": true
+  },
+  {
+    "id": "suji",
+    "names": {
+      "hi": ["suji", "sooji", "rava", "सूजी", "रवा"],
+      "en": ["semolina", "suji", "rava"],
+      "kn": ["rave", "ರವೆ"],
+      "te": ["ravva", "రవ్వ"],
+      "ta": ["ravai", "ரவை"],
+      "mr": ["rava", "रवा"],
+      "bn": ["suji", "সুজি"],
+      "gu": ["suji", "ravo", "રવો"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 5600,
+    "demoPrice": true
+  },
+  {
+    "id": "poha",
+    "names": {
+      "hi": ["poha", "chivda", "पोहा", "चिवड़ा"],
+      "en": ["flattened rice", "poha"],
+      "kn": ["avalakki", "ಅವಲಕ್ಕಿ"],
+      "te": ["atukulu", "అటుకులు"],
+      "ta": ["aval", "அவல்"],
+      "mr": ["pohe", "पोहे"],
+      "bn": ["chire", "চিঁড়ে"],
+      "gu": ["pauva", "પૌંઆ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 6000,
+    "demoPrice": true
+  },
+  {
+    "id": "toor_dal",
+    "names": {
+      "hi": ["toor dal", "tur dal", "arhar dal", "arhar", "तूर दाल", "अरहर दाल"],
+      "en": ["toor dal", "pigeon pea"],
+      "kn": ["togari bele", "ತೊಗರಿ ಬೇಳೆ"],
+      "te": ["kandi pappu", "కంది పప్పు"],
+      "ta": ["thuvaram paruppu", "துவரம் பருப்பு"],
+      "mr": ["tur dal", "तूर डाळ"],
+      "bn": ["arhar dal", "অড়হর ডাল"],
+      "gu": ["tuver dal", "તુવેર દાળ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 16500,
+    "demoPrice": true
+  },
+  {
+    "id": "moong_dal",
+    "names": {
+      "hi": ["moong dal", "mung dal", "moong", "मूंग दाल", "मूंग"],
+      "en": ["moong dal", "green gram"],
+      "kn": ["hesaru bele", "ಹೆಸರು ಬೇಳೆ"],
+      "te": ["pesara pappu", "పెసర పప్పు"],
+      "ta": ["paasi paruppu", "பாசிப்பருப்பு"],
+      "mr": ["moog dal", "मूग डाळ"],
+      "bn": ["moog dal", "মুগ ডাল"],
+      "gu": ["mag dal", "મગની દાળ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 13000,
+    "demoPrice": true
+  },
+  {
+    "id": "masoor_dal",
+    "names": {
+      "hi": ["masoor dal", "masur dal", "masoor", "मसूर दाल", "मसूर"],
+      "en": ["masoor dal", "red lentil"],
+      "kn": ["masoor bele", "ಮಸೂರ್ ಬೇಳೆ"],
+      "te": ["masoor pappu", "మసూర్ పప్పు"],
+      "ta": ["masoor paruppu", "மசூர் பருப்பு"],
+      "mr": ["masoor dal", "मसूर डाळ"],
+      "bn": ["moshur dal", "মসুর ডাল"],
+      "gu": ["masoor dal", "મસૂર દાળ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 11500,
+    "demoPrice": true
+  },
+  {
+    "id": "chana_dal",
+    "names": {
+      "hi": ["chana dal", "चना दाल"],
+      "en": ["chana dal", "split chickpea"],
+      "kn": ["kadale bele", "ಕಡಲೆ ಬೇಳೆ"],
+      "te": ["senaga pappu", "శనగ పప్పు"],
+      "ta": ["kadalai paruppu", "கடலை பருப்பு"],
+      "mr": ["harbhara dal", "चणा डाळ"],
+      "bn": ["chholar dal", "ছোলার ডাল"],
+      "gu": ["chana dal", "ચણાની દાળ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 9500,
+    "demoPrice": true
+  },
+  {
+    "id": "urad_dal",
+    "names": {
+      "hi": ["urad dal", "urad", "उड़द दाल", "उड़द"],
+      "en": ["urad dal", "black gram"],
+      "kn": ["uddina bele", "ಉದ್ದಿನ ಬೇಳೆ"],
+      "te": ["minapa pappu", "మినప పప్పు"],
+      "ta": ["ulundhu", "உளுந்து"],
+      "mr": ["udid dal", "उडीद डाळ"],
+      "bn": ["biulir dal", "বিউলির ডাল"],
+      "gu": ["adad dal", "અડદની દાળ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 14000,
+    "demoPrice": true
+  },
+  {
+    "id": "kabuli_chana",
+    "names": {
+      "hi": ["kabuli chana", "chhole", "chana", "काबुली चना", "छोले"],
+      "en": ["chickpeas", "kabuli chana"],
+      "kn": ["kadale", "ಕಡಲೆ"],
+      "te": ["senagalu", "శనగలు"],
+      "ta": ["kondaikadalai", "கொண்டைக்கடலை"],
+      "mr": ["kabuli chana", "काबुली चणा"],
+      "bn": ["kabuli chhola", "কাবুলি ছোলা"],
+      "gu": ["kabuli chana", "કાબુલી ચણા"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 13500,
+    "demoPrice": true
+  },
+  {
+    "id": "rajma",
+    "names": {
+      "hi": ["rajma", "राजमा"],
+      "en": ["kidney beans", "rajma"],
+      "kn": ["rajma", "ರಾಜ್ಮಾ"],
+      "te": ["rajma", "రాజ్మా"],
+      "ta": ["rajma", "ராஜ்மா"],
+      "mr": ["rajma", "राजमा"],
+      "bn": ["rajma", "রাজমা"],
+      "gu": ["rajma", "રાજમા"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 14500,
+    "demoPrice": true
+  },
+  {
+    "id": "cooking_oil",
+    "names": {
+      "hi": ["tel", "refined tel", "khane ka tel", "तेल", "रिफाइंड तेल"],
+      "en": ["cooking oil", "oil", "refined oil"],
+      "kn": ["adige enne", "enne", "ಎಣ್ಣೆ", "ಅಡುಗೆ ಎಣ್ಣೆ"],
+      "te": ["vanta noone", "noone", "నూనె"],
+      "ta": ["samayal ennai", "ennai", "எண்ணெய்"],
+      "mr": ["tel", "तेल"],
+      "bn": ["tel", "তেল"],
+      "gu": ["tel", "તેલ"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 14500,
+    "demoPrice": true
+  },
+  {
+    "id": "mustard_oil",
+    "names": {
+      "hi": ["sarso tel", "sarson tel", "sarso ka tel", "सरसों तेल", "सरसों का तेल"],
+      "en": ["mustard oil"],
+      "kn": ["sasive enne", "ಸಾಸಿವೆ ಎಣ್ಣೆ"],
+      "te": ["aavala noone", "ఆవాల నూనె"],
+      "ta": ["kadugu ennai", "கடுகு எண்ணெய்"],
+      "mr": ["mohari tel", "मोहरी तेल"],
+      "bn": ["shorsher tel", "সর্ষের তেল"],
+      "gu": ["rai tel", "રાઈનું તેલ"]
+    },
+    "defaultUnit": "l",
+    "defaultPricePaise": 17500,
+    "demoPrice": true
+  },
+  {
+    "id": "ghee",
+    "names": {
+      "hi": ["ghee", "desi ghee", "घी", "देसी घी"],
+      "en": ["ghee", "clarified butter"],
+      "kn": ["tuppa", "ತುಪ್ಪ"],
+      "te": ["neyyi", "నెయ్యి"],
+      "ta": ["nei", "நெய்"],
+      "mr": ["toop", "tup", "तूप"],
+      "bn": ["ghee", "ঘি"],
+      "gu": ["ghee", "ઘી"]
+    },
+    "defaultUnit": "l",
+    "defaultPricePaise": 62000,
+    "demoPrice": true
+  },
+  {
+    "id": "sugar",
+    "names": {
+      "hi": ["cheeni", "chini", "shakkar", "चीनी", "शक्कर"],
+      "en": ["sugar"],
+      "kn": ["sakkare", "ಸಕ್ಕರೆ"],
+      "te": ["chakkera", "panchadara", "చక్కెర", "పంచదార"],
+      "ta": ["sarkkarai", "சர்க்கரை"],
+      "mr": ["sakhar", "साखर"],
+      "bn": ["chini", "চিনি"],
+      "gu": ["khand", "ખાંડ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 4600,
+    "demoPrice": true
+  },
+  {
+    "id": "jaggery",
+    "names": {
+      "hi": ["gud", "gur", "गुड़"],
+      "en": ["jaggery"],
+      "kn": ["bella", "ಬೆಲ್ಲ"],
+      "te": ["bellam", "బెల్లం"],
+      "ta": ["vellam", "வெல்லம்"],
+      "mr": ["gul", "गूळ"],
+      "bn": ["gur", "গুড়"],
+      "gu": ["gol", "ગોળ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 6500,
+    "demoPrice": true
+  },
+  {
+    "id": "salt",
+    "names": {
+      "hi": ["namak", "tata namak", "नमक"],
+      "en": ["salt", "tata salt"],
+      "kn": ["uppu", "ಉಪ್ಪು"],
+      "te": ["uppu", "ఉప్పు"],
+      "ta": ["uppu", "உப்பு"],
+      "mr": ["meeth", "मीठ"],
+      "bn": ["nun", "lobon", "নুন", "লবণ"],
+      "gu": ["mithu", "મીઠું"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 2800,
+    "demoPrice": true
+  },
+  {
+    "id": "tea",
+    "names": {
+      "hi": ["chai", "chai patti", "चाय", "चाय पत्ती"],
+      "en": ["tea", "tea leaves", "tea powder"],
+      "kn": ["chaha pudi", "ಟೀ ಪುಡಿ"],
+      "te": ["tea podi", "టీ పొడి"],
+      "ta": ["tea thool", "டீ தூள்"],
+      "mr": ["chaha patti", "चहा पावडर"],
+      "bn": ["cha pata", "চা পাতা"],
+      "gu": ["cha patti", "ચા પત્તી"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 14000,
+    "demoPrice": true
+  },
+  {
+    "id": "coffee",
+    "names": {
+      "hi": ["coffee", "कॉफी"],
+      "en": ["coffee"],
+      "kn": ["coffee", "ಕಾಫಿ"],
+      "te": ["coffee", "కాఫీ"],
+      "ta": ["coffee", "காபி"],
+      "mr": ["coffee", "कॉफी"],
+      "bn": ["coffee", "কফি"],
+      "gu": ["coffee", "કોફી"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 18000,
+    "demoPrice": true
+  },
+  {
+    "id": "milk",
+    "names": {
+      "hi": ["doodh", "dudh", "दूध"],
+      "en": ["milk"],
+      "kn": ["haalu", "ಹಾಲು"],
+      "te": ["paalu", "పాలు"],
+      "ta": ["paal", "பால்"],
+      "mr": ["doodh", "दूध"],
+      "bn": ["dudh", "দুধ"],
+      "gu": ["dudh", "દૂધ"]
+    },
+    "defaultUnit": "l",
+    "defaultPricePaise": 6400,
+    "demoPrice": true
+  },
+  {
+    "id": "paneer",
+    "names": {
+      "hi": ["paneer", "panir", "पनीर"],
+      "en": ["paneer", "cottage cheese"],
+      "kn": ["paneer", "ಪನೀರ್"],
+      "te": ["paneer", "పనీర్"],
+      "ta": ["paneer", "பன்னீர்"],
+      "mr": ["paneer", "पनीर"],
+      "bn": ["ponir", "পনির"],
+      "gu": ["paneer", "પનીર"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 40000,
+    "demoPrice": true
+  },
+  {
+    "id": "curd",
+    "names": {
+      "hi": ["dahi", "दही"],
+      "en": ["curd", "yogurt"],
+      "kn": ["mosaru", "ಮೊಸರು"],
+      "te": ["perugu", "పెరుగు"],
+      "ta": ["thayir", "தயிர்"],
+      "mr": ["dahi", "दही"],
+      "bn": ["doi", "দই"],
+      "gu": ["dahi", "દહીં"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 8000,
+    "demoPrice": true
+  },
+  {
+    "id": "butter",
+    "names": {
+      "hi": ["makkhan", "makhan", "butter", "मक्खन", "बटर"],
+      "en": ["butter"],
+      "kn": ["benne", "ಬೆಣ್ಣೆ"],
+      "te": ["venna", "వెన్న"],
+      "ta": ["vennai", "வெண்ணெய்"],
+      "mr": ["loni", "लोणी"],
+      "bn": ["makhon", "মাখন"],
+      "gu": ["makhan", "માખણ"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 5600,
+    "demoPrice": true
+  },
+  {
+    "id": "cheese",
+    "names": {
+      "hi": ["cheese", "चीज़", "चीज"],
+      "en": ["cheese"],
+      "kn": ["cheese", "ಚೀಸ್"],
+      "te": ["cheese", "చీజ్"],
+      "ta": ["cheese", "சீஸ்"],
+      "mr": ["cheese", "चीज"],
+      "bn": ["cheese", "চিজ"],
+      "gu": ["cheese", "ચીઝ"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 13500,
+    "demoPrice": true
+  },
+  {
+    "id": "onion",
+    "names": {
+      "hi": ["pyaaz", "pyaj", "kanda", "प्याज", "प्याज़", "कांदा"],
+      "en": ["onion", "onions"],
+      "kn": ["eerulli", "ಈರುಳ್ಳಿ"],
+      "te": ["ullipaya", "ఉల్లిపాయ"],
+      "ta": ["vengayam", "வெங்காயம்"],
+      "mr": ["kanda", "कांदा"],
+      "bn": ["peyaj", "পেঁয়াজ"],
+      "gu": ["dungli", "ડુંગળી"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 4000,
+    "demoPrice": true
+  },
+  {
+    "id": "potato",
+    "names": {
+      "hi": ["aalu", "alu", "aloo", "आलू"],
+      "en": ["potato", "potatoes"],
+      "kn": ["aalugadde", "ಆಲೂಗಡ್ಡೆ"],
+      "te": ["bangaladumpa", "బంగాళాదుంప"],
+      "ta": ["urulaikizhangu", "உருளைக்கிழங்கு"],
+      "mr": ["batata", "बटाटा"],
+      "bn": ["alu", "আলু"],
+      "gu": ["bataka", "બટાકા"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 3200,
+    "demoPrice": true
+  },
+  {
+    "id": "tomato",
+    "names": {
+      "hi": ["tamatar", "टमाटर"],
+      "en": ["tomato", "tomatoes"],
+      "kn": ["tomato", "ಟೊಮೆಟೊ"],
+      "te": ["tamata", "టమాటా"],
+      "ta": ["thakkali", "தக்காளி"],
+      "mr": ["tomato", "टोमॅटो"],
+      "bn": ["tomato", "টমেটো"],
+      "gu": ["tameta", "ટામેટા"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 5000,
+    "demoPrice": true
+  },
+  {
+    "id": "garlic",
+    "names": {
+      "hi": ["lahsun", "lehsun", "लहसुन"],
+      "en": ["garlic"],
+      "kn": ["bellulli", "ಬೆಳ್ಳುಳ್ಳಿ"],
+      "te": ["vellulli", "వెల్లుల్లి"],
+      "ta": ["poondu", "பூண்டு"],
+      "mr": ["lasun", "लसूण"],
+      "bn": ["roshun", "রসুন"],
+      "gu": ["lasan", "લસણ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 18000,
+    "demoPrice": true
+  },
+  {
+    "id": "ginger",
+    "names": {
+      "hi": ["adrak", "अदरक"],
+      "en": ["ginger"],
+      "kn": ["shunti", "ಶುಂಠಿ"],
+      "te": ["allam", "అల్లం"],
+      "ta": ["inji", "இஞ்சி"],
+      "mr": ["ale", "आले"],
+      "bn": ["ada", "আদা"],
+      "gu": ["adu", "આદુ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 14000,
+    "demoPrice": true
+  },
+  {
+    "id": "green_chilli",
+    "names": {
+      "hi": ["hari mirch", "mirchi", "हरी मिर्च", "मिर्ची"],
+      "en": ["green chilli", "chilli"],
+      "kn": ["hasiru menasinakayi", "ಮೆಣಸಿನಕಾಯಿ"],
+      "te": ["pachi mirchi", "పచ్చిమిర్చి"],
+      "ta": ["pachai milagai", "பச்சை மிளகாய்"],
+      "mr": ["hirvi mirchi", "हिरवी मिरची"],
+      "bn": ["kancha lonka", "কাঁচা লঙ্কা"],
+      "gu": ["lila marcha", "લીલા મરચા"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 9000,
+    "demoPrice": true
+  },
+  {
+    "id": "turmeric",
+    "names": {
+      "hi": ["haldi", "haldi powder", "हल्दी", "हल्दी पाउडर"],
+      "en": ["turmeric", "turmeric powder"],
+      "kn": ["arishina", "ಅರಿಶಿನ"],
+      "te": ["pasupu", "పసుపు"],
+      "ta": ["manjal", "மஞ்சள்"],
+      "mr": ["halad", "हळद"],
+      "bn": ["holud", "হলুদ"],
+      "gu": ["haldar", "હળદર"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 3500,
+    "demoPrice": true
+  },
+  {
+    "id": "red_chilli_powder",
+    "names": {
+      "hi": ["lal mirch", "mirch powder", "लाल मिर्च", "मिर्च पाउडर"],
+      "en": ["red chilli powder", "chilli powder"],
+      "kn": ["menasina pudi", "ಮೆಣಸಿನ ಪುಡಿ"],
+      "te": ["karam", "కారం"],
+      "ta": ["milagai thool", "மிளகாய் தூள்"],
+      "mr": ["lal tikhat", "लाल तिखट"],
+      "bn": ["lonka guro", "লঙ্কা গুঁড়ো"],
+      "gu": ["lal marchu", "લાલ મરચું"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 4500,
+    "demoPrice": true
+  },
+  {
+    "id": "coriander_powder",
+    "names": {
+      "hi": ["dhaniya", "dhaniya powder", "धनिया", "धनिया पाउडर"],
+      "en": ["coriander powder", "coriander"],
+      "kn": ["dhaniya pudi", "ಕೊತ್ತಂಬರಿ ಪುಡಿ"],
+      "te": ["dhaniyala podi", "ధనియాల పొడి"],
+      "ta": ["malli thool", "மல்லி தூள்"],
+      "mr": ["dhane pod", "धणे पूड"],
+      "bn": ["dhone guro", "ধনে গুঁড়ো"],
+      "gu": ["dhana powder", "ધાણા પાવડર"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 3800,
+    "demoPrice": true
+  },
+  {
+    "id": "cumin",
+    "names": {
+      "hi": ["jeera", "zira", "जीरा"],
+      "en": ["cumin", "cumin seeds"],
+      "kn": ["jeerige", "ಜೀರಿಗೆ"],
+      "te": ["jeelakarra", "జీలకర్ర"],
+      "ta": ["seeragam", "சீரகம்"],
+      "mr": ["jeere", "जिरे"],
+      "bn": ["jire", "জিরে"],
+      "gu": ["jeeru", "જીરું"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 7000,
+    "demoPrice": true
+  },
+  {
+    "id": "mustard_seeds",
+    "names": {
+      "hi": ["rai", "sarson", "राई", "सरसों"],
+      "en": ["mustard seeds"],
+      "kn": ["sasive", "ಸಾಸಿವೆ"],
+      "te": ["aavalu", "ఆవాలు"],
+      "ta": ["kadugu", "கடுகு"],
+      "mr": ["mohari", "मोहरी"],
+      "bn": ["shorshe", "সর্ষে"],
+      "gu": ["rai", "રાઈ"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 3000,
+    "demoPrice": true
+  },
+  {
+    "id": "garam_masala",
+    "names": {
+      "hi": ["garam masala", "गरम मसाला"],
+      "en": ["garam masala"],
+      "kn": ["garam masala", "ಗರಂ ಮಸಾಲಾ"],
+      "te": ["garam masala", "గరం మసాలా"],
+      "ta": ["garam masala", "கரம் மசாலா"],
+      "mr": ["garam masala", "गरम मसाला"],
+      "bn": ["gorom moshla", "গরম মশলা"],
+      "gu": ["garam masala", "ગરમ મસાલો"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 7500,
+    "demoPrice": true
+  },
+  {
+    "id": "black_pepper",
+    "names": {
+      "hi": ["kali mirch", "golki", "काली मिर्च"],
+      "en": ["black pepper", "pepper"],
+      "kn": ["kari menasu", "ಕಾಳುಮೆಣಸು"],
+      "te": ["miriyalu", "మిరియాలు"],
+      "ta": ["milagu", "மிளகு"],
+      "mr": ["kali mire", "काळी मिरी"],
+      "bn": ["gol morich", "গোল মরিচ"],
+      "gu": ["mari", "મરી"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 8500,
+    "demoPrice": true
+  },
+  {
+    "id": "soap",
+    "names": {
+      "hi": ["sabun", "saabun", "nahane ka sabun", "साबुन"],
+      "en": ["soap", "bath soap"],
+      "kn": ["saaboonu", "ಸಾಬೂನು"],
+      "te": ["sabbu", "సబ్బు"],
+      "ta": ["soppu", "சோப்பு"],
+      "mr": ["saban", "साबण"],
+      "bn": ["saban", "সাবান"],
+      "gu": ["sabu", "સાબુ"]
+    },
+    "defaultUnit": "pcs",
+    "defaultPricePaise": 3500,
+    "demoPrice": true
+  },
+  {
+    "id": "detergent",
+    "names": {
+      "hi": ["surf", "detergent", "kapde ka sabun", "सर्फ", "डिटर्जेंट"],
+      "en": ["detergent", "washing powder"],
+      "kn": ["detergent", "ಡಿಟರ್ಜೆಂಟ್"],
+      "te": ["surf", "డిటర్జెంట్"],
+      "ta": ["detergent", "சலவை தூள்"],
+      "mr": ["detergent", "डिटर्जंट"],
+      "bn": ["detergent", "ডিটারজেন্ট"],
+      "gu": ["detergent", "ડિટર્જન્ટ"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 9500,
+    "demoPrice": true
+  },
+  {
+    "id": "dishwash",
+    "names": {
+      "hi": ["vim", "bartan sabun", "विम", "बर्तन साबुन"],
+      "en": ["dishwash", "dishwash bar"],
+      "kn": ["vim", "ವಿಮ್"],
+      "te": ["vim", "విమ్"],
+      "ta": ["vim", "விம்"],
+      "mr": ["vim", "व्हिम"],
+      "bn": ["vim", "ভিম"],
+      "gu": ["vim", "વિમ"]
+    },
+    "defaultUnit": "pcs",
+    "defaultPricePaise": 2000,
+    "demoPrice": true
+  },
+  {
+    "id": "toothpaste",
+    "names": {
+      "hi": ["toothpaste", "manjan", "colgate", "टूथपेस्ट", "मंजन"],
+      "en": ["toothpaste"],
+      "kn": ["toothpaste", "ಟೂತ್‌ಪೇಸ್ಟ್"],
+      "te": ["toothpaste", "టూత్‌పేస్ట్"],
+      "ta": ["toothpaste", "பற்பசை"],
+      "mr": ["toothpaste", "टूथपेस्ट"],
+      "bn": ["toothpaste", "টুথপেস্ট"],
+      "gu": ["toothpaste", "ટૂથપેસ્ટ"]
+    },
+    "defaultUnit": "pcs",
+    "defaultPricePaise": 6500,
+    "demoPrice": true
+  },
+  {
+    "id": "shampoo",
+    "names": {
+      "hi": ["shampoo", "शैम्पू", "शैंपू"],
+      "en": ["shampoo"],
+      "kn": ["shampoo", "ಶಾಂಪೂ"],
+      "te": ["shampoo", "షాంపూ"],
+      "ta": ["shampoo", "ஷாம்பு"],
+      "mr": ["shampoo", "शॅम्पू"],
+      "bn": ["shampoo", "শ্যাম্পু"],
+      "gu": ["shampoo", "શેમ્પૂ"]
+    },
+    "defaultUnit": "pcs",
+    "defaultPricePaise": 12000,
+    "demoPrice": true
+  },
+  {
+    "id": "hair_oil",
+    "names": {
+      "hi": ["nariyal tel", "coconut oil", "hair oil", "नारियल तेल"],
+      "en": ["hair oil", "coconut oil"],
+      "kn": ["kobbari enne", "ಕೊಬ್ಬರಿ ಎಣ್ಣೆ"],
+      "te": ["kobbari noone", "కొబ్బరి నూనె"],
+      "ta": ["thengai ennai", "தேங்காய் எண்ணெய்"],
+      "mr": ["khobrel tel", "खोबरेल तेल"],
+      "bn": ["narkel tel", "নারকেল তেল"],
+      "gu": ["koprel tel", "કોપરેલ તેલ"]
+    },
+    "defaultUnit": "pcs",
+    "defaultPricePaise": 11000,
+    "demoPrice": true
+  },
+  {
+    "id": "biscuits",
+    "names": {
+      "hi": ["biscuit", "biscuits", "parle g", "बिस्कुट", "बिस्किट"],
+      "en": ["biscuits", "biscuit"],
+      "kn": ["biscuit", "ಬಿಸ್ಕೆಟ್"],
+      "te": ["biscuit", "బిస్కెట్"],
+      "ta": ["biscuit", "பிஸ்கட்"],
+      "mr": ["biscuit", "बिस्कीट"],
+      "bn": ["biscuit", "বিস্কুট"],
+      "gu": ["biscuit", "બિસ્કિટ"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 1000,
+    "demoPrice": true
+  },
+  {
+    "id": "noodles",
+    "names": {
+      "hi": ["maggi", "noodles", "मैगी", "नूडल्स"],
+      "en": ["noodles", "instant noodles"],
+      "kn": ["maggi", "ಮ್ಯಾಗಿ"],
+      "te": ["maggi", "మ్యాగీ"],
+      "ta": ["maggi", "மேகி"],
+      "mr": ["maggi", "मॅगी"],
+      "bn": ["maggi", "ম্যাগি"],
+      "gu": ["maggi", "મેગી"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 1400,
+    "demoPrice": true
+  },
+  {
+    "id": "bread",
+    "names": {
+      "hi": ["bread", "ब्रेड"],
+      "en": ["bread"],
+      "kn": ["bread", "ಬ್ರೆಡ್"],
+      "te": ["bread", "బ్రెడ్"],
+      "ta": ["bread", "பிரெட்"],
+      "mr": ["bread", "ब्रेड"],
+      "bn": ["pauruti", "পাউরুটি"],
+      "gu": ["bread", "બ્રેડ"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 4500,
+    "demoPrice": true
+  },
+  {
+    "id": "eggs",
+    "names": {
+      "hi": ["anda", "ande", "अंडा", "अंडे"],
+      "en": ["egg", "eggs"],
+      "kn": ["motte", "ಮೊಟ್ಟೆ"],
+      "te": ["guddu", "gudlu", "గుడ్డు", "గుడ్లు"],
+      "ta": ["muttai", "முட்டை"],
+      "mr": ["andi", "अंडी"],
+      "bn": ["dim", "ডিম"],
+      "gu": ["inda", "ઈંડા"]
+    },
+    "defaultUnit": "dozen",
+    "defaultPricePaise": 8400,
+    "demoPrice": true
+  },
+  {
+    "id": "peanuts",
+    "names": {
+      "hi": ["moongfali", "mungfali", "मूंगफली"],
+      "en": ["peanuts", "peanut", "groundnut"],
+      "kn": ["kadale kayi", "ಕಡಲೆಕಾಯಿ"],
+      "te": ["verusenaga", "వేరుశనగ"],
+      "ta": ["verkadalai", "வேர்க்கடலை"],
+      "mr": ["shengdana", "शेंगदाणे"],
+      "bn": ["chinabadam", "চিনাবাদাম"],
+      "gu": ["singdana", "સીંગદાણા"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 13500,
+    "demoPrice": true
+  },
+  {
+    "id": "cashew",
+    "names": {
+      "hi": ["kaju", "काजू"],
+      "en": ["cashew", "cashews"],
+      "kn": ["godambi", "ಗೋಡಂಬಿ"],
+      "te": ["jeedipappu", "జీడిపప్పు"],
+      "ta": ["mundhiri", "முந்திரி"],
+      "mr": ["kaju", "काजू"],
+      "bn": ["kaju", "কাজু"],
+      "gu": ["kaju", "કાજુ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 85000,
+    "demoPrice": true
+  },
+  {
+    "id": "almonds",
+    "names": {
+      "hi": ["badam", "badaam", "बादाम"],
+      "en": ["almond", "almonds"],
+      "kn": ["badami", "ಬಾದಾಮಿ"],
+      "te": ["badam", "బాదం"],
+      "ta": ["badam", "பாதாம்"],
+      "mr": ["badam", "बदाम"],
+      "bn": ["badam", "বাদাম"],
+      "gu": ["badam", "બદામ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 78000,
+    "demoPrice": true
+  },
+  {
+    "id": "raisins",
+    "names": {
+      "hi": ["kishmish", "kismis", "किशमिश"],
+      "en": ["raisins", "raisin"],
+      "kn": ["ona drakshi", "ಒಣದ್ರಾಕ್ಷಿ"],
+      "te": ["kismis", "కిస్మిస్"],
+      "ta": ["ulardhiratchai", "உலர் திராட்சை"],
+      "mr": ["manuka", "मनुका"],
+      "bn": ["kishmish", "কিশমিশ"],
+      "gu": ["draksh", "સૂકી દ્રાક્ષ"]
+    },
+    "defaultUnit": "kg",
+    "defaultPricePaise": 38000,
+    "demoPrice": true
+  },
+  {
+    "id": "pickle",
+    "names": {
+      "hi": ["achar", "achaar", "अचार"],
+      "en": ["pickle"],
+      "kn": ["uppinakayi", "ಉಪ್ಪಿನಕಾಯಿ"],
+      "te": ["pachadi", "పచ్చడి"],
+      "ta": ["oorugai", "ஊறுகாய்"],
+      "mr": ["lonche", "लोणचे"],
+      "bn": ["achar", "আচার"],
+      "gu": ["athanu", "અથાણું"]
+    },
+    "defaultUnit": "pcs",
+    "defaultPricePaise": 9500,
+    "demoPrice": true
+  },
+  {
+    "id": "ketchup",
+    "names": {
+      "hi": ["sauce", "ketchup", "tomato sauce", "सॉस", "केचप"],
+      "en": ["ketchup", "tomato ketchup", "sauce"],
+      "kn": ["sauce", "ಸಾಸ್"],
+      "te": ["sauce", "సాస్"],
+      "ta": ["sauce", "சாஸ்"],
+      "mr": ["sauce", "सॉस"],
+      "bn": ["sauce", "সস"],
+      "gu": ["sauce", "સોસ"]
+    },
+    "defaultUnit": "pcs",
+    "defaultPricePaise": 12500,
+    "demoPrice": true
+  },
+  {
+    "id": "agarbatti",
+    "names": {
+      "hi": ["agarbatti", "अगरबत्ती"],
+      "en": ["incense sticks", "agarbatti"],
+      "kn": ["agarbatti", "ಊದುಬತ್ತಿ"],
+      "te": ["agarbatti", "అగరబత్తి"],
+      "ta": ["oothuvathi", "ஊதுபத்தி"],
+      "mr": ["agarbatti", "अगरबत्ती"],
+      "bn": ["agorbati", "আগরবাতি"],
+      "gu": ["agarbatti", "અગરબત્તી"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 2500,
+    "demoPrice": true
+  },
+  {
+    "id": "matchbox",
+    "names": {
+      "hi": ["machis", "माचिस"],
+      "en": ["matchbox", "matches"],
+      "kn": ["benki kaddi", "ಬೆಂಕಿಪೊಟ್ಟಣ"],
+      "te": ["aggipette", "అగ్గిపెట్టె"],
+      "ta": ["theeppetti", "தீப்பெட்டி"],
+      "mr": ["kadipeti", "काडीपेटी"],
+      "bn": ["deshlai", "দেশলাই"],
+      "gu": ["bakas", "દીવાસળી"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 1500,
+    "demoPrice": true
+  },
+  {
+    "id": "candle",
+    "names": {
+      "hi": ["mombatti", "मोमबत्ती"],
+      "en": ["candle", "candles"],
+      "kn": ["menabatti", "ಮೇಣದಬತ್ತಿ"],
+      "te": ["kovvotti", "కొవ్వొత్తి"],
+      "ta": ["mezhuguvathi", "மெழுகுவர்த்தி"],
+      "mr": ["menbatti", "मेणबत्ती"],
+      "bn": ["mombati", "মোমবাতি"],
+      "gu": ["minbatti", "મીણબત્તી"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 4000,
+    "demoPrice": true
+  },
+  {
+    "id": "papad",
+    "names": {
+      "hi": ["papad", "पापड़"],
+      "en": ["papad", "papadam"],
+      "kn": ["happala", "ಹಪ್ಪಳ"],
+      "te": ["appadam", "అప్పడం"],
+      "ta": ["appalam", "அப்பளம்"],
+      "mr": ["papad", "पापड"],
+      "bn": ["papor", "পাঁপড়"],
+      "gu": ["papad", "પાપડ"]
+    },
+    "defaultUnit": "packet",
+    "defaultPricePaise": 5500,
+    "demoPrice": true
+  }
+]

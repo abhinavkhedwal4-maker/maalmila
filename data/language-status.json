@@ -1,0 +1,82 @@
+[
+  {
+    "code": "hi",
+    "label": "Hindi / Hinglish",
+    "nativeLabel": "हिन्दी / Hinglish",
+    "locale": "hi-IN",
+    "status": "verified",
+    "voiceTested": true,
+    "testedOn": "Internal fixtures (10 + 46 Bol-Bill) & Chrome hi-IN",
+    "notes": "Devanagari and Latin Hinglish spellings verified on internal fixtures."
+  },
+  {
+    "code": "en",
+    "label": "English (India)",
+    "nativeLabel": "English (India)",
+    "locale": "en-IN",
+    "status": "verified",
+    "voiceTested": true,
+    "testedOn": "Internal fixtures (10 + Bol-Bill English) & Chrome en-IN",
+    "notes": "Indian English kirana items and currency verified on internal fixtures."
+  },
+  {
+    "code": "kn",
+    "label": "Kannada",
+    "nativeLabel": "ಕನ್ನಡ",
+    "locale": "kn-IN",
+    "status": "beta",
+    "voiceTested": false,
+    "testedOn": "",
+    "notes": "Lexicon and 10 internal fixtures pass; needs native-speaker voice test."
+  },
+  {
+    "code": "te",
+    "label": "Telugu",
+    "nativeLabel": "తెలుగు",
+    "locale": "te-IN",
+    "status": "beta",
+    "voiceTested": false,
+    "testedOn": "",
+    "notes": "Lexicon and 10 internal fixtures pass; needs native-speaker voice test."
+  },
+  {
+    "code": "ta",
+    "label": "Tamil",
+    "nativeLabel": "தமிழ்",
+    "locale": "ta-IN",
+    "status": "beta",
+    "voiceTested": false,
+    "testedOn": "",
+    "notes": "Lexicon and 10 internal fixtures pass; needs native-speaker voice test."
+  },
+  {
+    "code": "mr",
+    "label": "Marathi",
+    "nativeLabel": "मराठी",
+    "locale": "mr-IN",
+    "status": "beta",
+    "voiceTested": false,
+    "testedOn": "",
+    "notes": "Lexicon and 10 internal fixtures pass; needs native-speaker voice test."
+  },
+  {
+    "code": "bn",
+    "label": "Bengali",
+    "nativeLabel": "বাংলা",
+    "locale": "bn-IN",
+    "status": "beta",
+    "voiceTested": false,
+    "testedOn": "",
+    "notes": "Lexicon and 10 internal fixtures pass; needs native-speaker voice test."
+  },
+  {
+    "code": "gu",
+    "label": "Gujarati",
+    "nativeLabel": "ગુજરાતી",
+    "locale": "gu-IN",
+    "status": "beta",
+    "voiceTested": false,
+    "testedOn": "",
+    "notes": "Lexicon and 10 internal fixtures pass; needs native-speaker voice test."
+  }
+]
